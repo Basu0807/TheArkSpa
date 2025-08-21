@@ -44,17 +44,16 @@ const SpaTreatment = () => {
         Rejuvenating Spa Treatments Tailored for Ultimate Relaxation
       </h2>
       <div id="spa_treatment" className="md:flex-row flex flex-col items-center justify-between w-[100%] md:h-[80%] m-auto">
-        <div ref={Top1_2Treatment} className=" flex flex-col justify-around items-center h-100">
+        <div ref={Top1_2Treatment} className=" flex flex-col justify-around items-center md:h-100">
           <div  className="flex-col items-start justify-between w-[60%] text-start flex-wrap">
-            <h2 className="relative top-9 right-12 text-xl font-bold border w-9 h-9 rounded-full text-center pt-1">
+            <h2 className="relative top-9 right-12 text-xl font-bold border w-9 md:h-9 rounded-full text-center pt-1">
               1
             </h2>
             <h2 className="text-2xl font-bold mb-3 whitespace-nowrap">
               Tranquil Massage Retreat
             </h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
-              mi. Aliquam in hendrerit urna. Pellentesque sit amet.
+              A soothing escape designed to melt away stress and restore inner peace.
             </p>
           </div>
           <div className="flex-col items-center justify-between w-[60%] text-start   ">
@@ -64,8 +63,7 @@ const SpaTreatment = () => {
 
             <h2 className="text-2xl font-bold mb-3 whitespace-nowrap">Aqua-Therapy Haven</h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
-              mi. Aliquam in hendrerit urna. Pellentesque sit amet.
+              Rejuvenation through water-based therapies that refresh body and mind.
             </p>
           </div>
         </div>
@@ -86,8 +84,7 @@ const SpaTreatment = () => {
               Revitalizing Facial Elixirs
             </h2>
             <p className="">
-              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
-              mi. Aliquam in hendrerit urna. Pellentesque sit amet.
+             Targeted skincare treatments that nourish, brighten, and renew your complexion.
             </p>
           </div>
           <div className="flex-col items-center justify-between w-[80%] ">
@@ -97,8 +94,7 @@ const SpaTreatment = () => {
 
             <h2 className="text-2xl font-bold mb-3 whitespace-nowrap">Glamorous Nail Retreat</h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
-              mi. Aliquam in hendrerit urna. Pellentesque sit amet.
+              A luxury nail care experience offering style, shine, and long-lasting beauty.
             </p>
           </div>
         </div>

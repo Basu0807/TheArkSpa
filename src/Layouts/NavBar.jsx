@@ -51,9 +51,9 @@ const NavBar = () => {
           src="https://img4.nbstatic.in/tr:w-500/625ff5ab6f487a000c0f5ec4.jpg"
           alt="logo"
         />
-        <div className=' hidden sm:block'>
-          <h1 className=' text-lg font-bold lg:text-3xl text-[#c29d3d]'>The Ark Spa & Salon</h1>
-          <p className='text-sm text-[#c29d3d]'>Experience relaxation and rejuvenation like never before</p>
+        <div className='  sm:block'>
+          <h1 className=' text-lg font-bold md:text-3xl text-[#c29d3d]'>The Ark Spa & Salon</h1>
+          <p className='hidden md:block text-sm text-[#c29d3d]'>Experience relaxation and rejuvenation like never before</p>
         </div>
       </div>
 
