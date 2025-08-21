@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -17,10 +17,19 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
-body {
+/* body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+} */
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: Libre Baskerville, serif;
+    background-image: linear-gradient(to right, #181818, #282828,#070707);
 }
+ /* h1,h2,h3 {
+  color: white;
+ } */

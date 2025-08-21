@@ -1,0 +1,36 @@
+#Hero_section{
+    /* background-image: url("https://images.pexels.com/photos/6724414/pexels-photo-6724414.jpeg"); */
+    /* background-image: url("https://images.pexels.com/photos/3764568/pexels-photo-3764568.jpeg"); */
+    background-size: cover;
+    background-position: center;
+}
+.About_image{
+    height: 300px;
+    width: 15rem;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 8px rgba(244, 239, 239, 0.1);
+}
+
+.About_image:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+.Advantage_image{
+    height: 90%;
+    width: 40em;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 8px rgba(244, 239, 239, 0.1);
+}
+#ScheduleImage{
+    background-image: url("https://images.pexels.com/photos/6724402/pexels-photo-6724402.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    overflow: hidden;
+}
